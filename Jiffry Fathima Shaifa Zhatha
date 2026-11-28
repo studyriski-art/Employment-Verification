@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Employment Verification | AQSA Fashion Mall</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f3f7;
+    color: #202631;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px 15px;
+}
+
+.verification-card {
+    background: #fff;
+    width: 100%;
+    max-width: 650px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 35px rgba(0,0,0,.08);
+    border-top: 6px solid #c92132;
+}
+
+.company-header {
+    background: #101e38;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.logo {
+    width: 65px;
+    height: 65px;
+    border: 2px solid #d52b3c;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.company-header h1 {
+    font-size: 23px;
+    letter-spacing: 1.5px;
+}
+
+.company-header p {
+    margin-top: 9px;
+    color: #d5dbe5;
+    font-size: 13px;
+}
+
+.status {
+    background: #fff5f5;
+    color: #a91d2d;
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #f0dddd;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #c92132;
+    border-radius: 50%;
+    margin-right: 7px;
+}
+
+.content {
+    padding: 30px 35px;
+}
+
+.content h2 {
+    color: #101e38;
+    font-size: 25px;
+}
+
+.description {
+    color: #737b89;
+    font-size: 13px;
+    margin-top: 8px;
+    margin-bottom: 25px;
+}
+
+.details {
+    border-top: 1px solid #e8eaf0;
+}
+
+.detail-item {
+    padding: 18px 0;
+    border-bottom: 1px solid #e8eaf0;
+}
+
+.detail-item span {
+    display: block;
+    font-size: 11px;
+    color: #818998;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+.detail-item strong {
+    display: block;
+    font-size: 15px;
+    color: #202631;
+    line-height: 1.5;
+}
+
+.detail-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.completed {
+    color: #247a4b !important;
+}
+
+.verified-message {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    background: #f1f8f3;
+    border: 1px solid #d4e9da;
+    padding: 17px;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+
+.check-icon {
+    width: 35px;
+    height: 35px;
+    background: #247a4b;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.verified-message strong {
+    color: #246b42;
+    font-size: 14px;
+}
+
+.verified-message p {
+    color: #668271;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+footer {
+    background: #f8f9fb;
+    text-align: center;
+    padding: 23px 15px;
+    color: #101e38;
+}
+
+.footer-line {
+    width: 45px;
+    height: 3px;
+    background: #c92132;
+    margin: 0 auto 15px;
+}
+
+footer strong {
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #737b89;
+    margin-top: 6px;
+}
+
+footer small {
+    display: block;
+    margin-top: 13px;
+    font-size: 10px;
+    color: #9299a5;
+}
+
+@media (max-width: 480px) {
+    .content {
+        padding: 25px 20px;
+    }
+
+    .company-header h1 {
+        font-size: 19px;
+    }
+
+    .content h2 {
+        font-size: 22px;
+    }
+
+    .detail-row {
+        gap: 10px;
+    }
+
+    .detail-item strong {
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="verification-card">
+
+    <header class="company-header">
+        <div class="logo">AFM</div>
+        <h1>AQSA FASHION MALL</h1>
+        <p>Fashion for a Better Tomorrow</p>
+    </header>
+
+    <div class="status">
+        <span class="status-dot"></span>
+        VERIFIED EMPLOYMENT RECORD
+    </div>
+
+    <section class="content">
+
+        <h2>Employment Verification</h2>
+        <p class="description">
+            Employee employment information and verification details.
+        </p>
+
+        <div class="details">
+
+            <div class="detail-item">
+                <span>EMPLOYEE NAME</span>
+                <strong>Jiffry Fathima Shaifa Zhatha</strong>
+            </div>
+
+            <div class="detail-item">
+                <span>JOB POSITION</span>
+                <strong>Data Entry Executive</strong>
+            </div>
+
+            <div class="detail-row">
+                <div class="detail-item">
+                    <span>START DATE</span>
+                    <strong>January 2026</strong>
+                </div>
+
+                <div class="detail-item">
+                    <span>END DATE</span>
+                    <strong>June 2026</strong>
+                </div>
+            </div>
+
+            <div class="detail-item">
+                <span>EMPLOYMENT STATUS</span>
+                <strong class="completed">Completed</strong>
+            </div>
+
+            <div class="detail-item">
+                <span>DOCUMENT</span>
+                <strong>Experience Letter</strong>
+            </div>
+
+        </div>
+
+        <div class="verified-message">
+            <div class="check-icon">✓</div>
+            <div>
+                <strong>Record successfully verified</strong>
+                <p>Employment record verification</p>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <div class="footer-line"></div>
+        <strong>AQSA FASHION MALL</strong>
+        <p>Fashion for a Better Tomorrow</p>
+        <small>Official Employment Verification Portal</small>
+    </footer>
+
+</main>
+
+</body>
+</html>
